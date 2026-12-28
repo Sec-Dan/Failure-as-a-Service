@@ -4,3 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # One pull request for everything, so packages that depend on each other move together.
+    groups:
+      npm:
+        patterns: ["*"]
